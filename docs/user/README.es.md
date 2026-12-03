@@ -36,6 +36,8 @@ El estado de cada juego y los informes de prueba están en las discusiones de [G
 
 Se admiten mandos mapeados por SDL, incluidos los sticks analógicos y los gatillos. Los controles de teclado y ratón se pueden configurar con un archivo `anyps5-input.ini`. Consulta [asignación de controles](INPUT_MAPPING.md) para ver los dispositivos admitidos y el formato de configuración.
 
+Para editar los controles sin escribir el archivo a mano, abre el [configurador web de controles](https://boykopovar.github.io/AnyPS5/input-mapper/). Descarga `anyps5-input.ini` y guárdalo junto al ejecutable generado. Si el juego ya está abierto, pulsa `F1` (atajo predeterminado) para recargar los cambios sin reiniciarlo. Si el archivo tiene un error, se conserva la configuración anterior y el registro indica la línea y el motivo.
+
 ## Aviso legal
 
 Este proyecto está destinado a fines de interoperabilidad, investigación, preservación y compatibilidad. No incluye, distribuye ni requiere software protegido por derechos de autor, firmware, claves criptográficas ni bibliotecas propietarias. Los usuarios son responsables de garantizar que cualquier binario utilizado con este proyecto se obtenga y utilice de acuerdo con las leyes aplicables y sus respectivos términos de licencia.
